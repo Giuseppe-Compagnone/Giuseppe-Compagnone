@@ -1,28 +1,32 @@
 # 👋 Hi, I'm Giuseppe Compagnone!
 
-I am a web developer with a strong focus on frontend technologies such as React.js, Next.js, and Node.js.  
-Currently, I am pursuing a degree in Artificial Intelligence and Robotics at the University of Catania.  
-I am also passionate about electronics and love working on Arduino-based projects that blend software with hardware.
+I’m pursuing a master’s degree in AI & Robotics at the University of Catania.  
+I build web and desktop apps with React, Next.js, and Electron.  
+I’m interested in local-first software, automation, and self-hosting.
 
 ---
 
-🔭 I am always building new projects to learn and grow.  
-🌱 I am dedicated to continuous learning and experimenting with emerging technologies.  
-👯 I am open to collaborations on exciting and meaningful tech projects.  
-🤖 I have a deep interest in AI, robotics, and interactive systems.  
-💬 Ask me about web development, frontend architecture, or hobby electronics!  
-📫 You can reach me through the links at the top of my profile.  
-💡 Interests: Web tech, electronics, robotics, and creative coding.  
-⚡ Fun fact: I love turning ideas into working prototypes – whether it's a web app or a robot.
+🔭 I’m building desktop tools and frontend interfaces for everyday workflows.  
+🌱 I’m exploring how to make software easier to run locally and maintain over time.  
+👯 I’m open to collaborating on frontend projects, desktop tools, and developer utilities.  
+🤖 I’m interested in AI and robotics, especially perception and human–robot interaction.  
+💬 Ask me about React, Electron, or running services on Linux.  
+📫 You can reach me through the links on my GitHub profile.  
+💡 Interests: local-first software, Linux homelabs, automation, and creative coding.  
+⚡ Fun fact: I run a Linux homelab and use it to experiment with self-hosted services.
 
 ---
 
-## 📈 Github Stats
+## 📈 GitHub Stats
 
-<details> 
+<details>
   <summary>💻 Most used languages</summary>
   <br/>
-  <p align="left"> <a href="https://github.com/Giuseppe-Compagnone"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giuseppe-Compagnone&layout=compact&count_private=true" alt="Giuseppe-Compagnone" /></a> </p>
+  <p align="left">
+    <a href="https://github.com/Giuseppe-Compagnone">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giuseppe-Compagnone&layout=compact" alt="Giuseppe Compagnone’s most used languages" />
+    </a>
+  </p>
 </details>
 
 ---
