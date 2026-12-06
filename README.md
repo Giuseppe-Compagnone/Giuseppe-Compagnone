@@ -21,21 +21,12 @@ I’m interested in local-first software, automation, and self-hosting.
 
 <details>
   <summary>💻 Most used languages</summary>
-
-| Language | Share of detected code |
-| --- | ---: |
-| TypeScript | 37.2% |
-| JavaScript | 34.8% |
-| SCSS | 16.9% |
-| Python | 9.3% |
-| Makefile | 0.8% |
-| Shell | 0.6% |
-| Other | 0.5% |
-
-Snapshot from GitHub language statistics for my public repositories, excluding forks.
-
-[Browse my public repositories](https://github.com/Giuseppe-Compagnone?tab=repositories&type=public)
-
+  <br/>
+  <p align="left">
+    <a href="https://github.com/Giuseppe-Compagnone">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Giuseppe-Compagnone&layout=compact" alt="Giuseppe Compagnone’s most used languages" />
+    </a>
+  </p>
 </details>
 
 ---
