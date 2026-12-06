@@ -33,4 +33,4 @@ I’m interested in local-first software, automation, and self-hosting.
 
 Thanks for stopping by! 🚀
 
-[☕ Support my work on Ko-fi](https://ko-fi.com/giuseppecompagnone)
+[💜 Sponsor me on GitHub](https://github.com/sponsors/Giuseppe-Compagnone) · [☕ Support my work on Ko-fi](https://ko-fi.com/giuseppecompagnone)
