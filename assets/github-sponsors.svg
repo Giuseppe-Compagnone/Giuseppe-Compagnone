@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="36" viewBox="0 0 154 36">
+  <title>GitHub Sponsors</title>
+  <style>
+    .button { fill: #f6f8fa; stroke: #d1d9e0; }
+    .icon { stroke: #bf3989; }
+    .label { fill: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      .button { fill: #161b22; stroke: #30363d; }
+      .icon { stroke: #f778ba; }
+      .label { fill: #f0f6fc; }
+    }
+  </style>
+  <rect class="button" x=".5" y=".5" width="153" height="35" rx="8"/>
+  <path class="icon" d="M22 25l-6.2-6.1a4 4 0 0 1 5.7-5.7l.5.5.5-.5a4 4 0 0 1 5.7 5.7Z"
+    fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="label" x="39" y="23" font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+    font-size="13" font-weight="600">GitHub Sponsors</text>
+</svg>
